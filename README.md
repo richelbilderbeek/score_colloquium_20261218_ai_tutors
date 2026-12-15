@@ -93,6 +93,59 @@ and irrelevant of regular learners.
 This effect has been found earlier, yet for 6th grade
 mathematics `[Huang et al., 2016][Shih et al., 2023]`
 
+## AI effectiveness 3 `[LearnLM Team et al, 2025]`
+
+- UK secondary schools, i.e. 11-16 year olds
+
+![LearnLM Team et al, 2025, figure 3](learnlm_team_et_al_2025_fig_3.svg)
+
+Treatment           |Mistake remediation|Misconception resolution|Knowledge transfer
+--------------------|-------------------|------------------------|------------------
+Static hint         |64%                |86.5%                   |55.5%
+Human tutor         |90.5%              |94.5%                   |60%
+LearnLM (Supervised)|92%                |95%                     |66%
+
+## There are better ways to improve
+
+### 1. Active teaching
+
+Consider active teaching.
+
+A big meta-analysis (`[Freeman et al., 2014]`) concluded:
+
+- Grades go up 0.47 standard deviation when active teaching
+- Failing 1.95 higher odds for lecturing
+ 
+![Freeman et al., 2014, figure 1a](freeman_et_al_2015_fig_1a.svg)
+![Freeman et al., 2014, figure 1b](freeman_et_al_2015_fig_1b.svg)
+
+### 2. Student-centered teaching
+
+One of the strongest effects to improve the quality of teaching
+is to use interactive, learner-centered teaching.
+
+One example randomized control trial is `[Xu et al., 2023]` (84 learners)
+
+Treatment       |Test score
+----------------|--------------------------------------
+Self-study      |13.4 (95% CI 11.5-15.2)
+Teacher-centered|21.9 (95% CI 19.3-24.6)
+Student-centered|29.4 (95% CI 26.4-32.2)
+
+![Xu et al., 2023, figure 2](xu_et_al_2023_fig_2_self_study.svg)
+
+### 3. Job-embedded coaching with active practice
+
+Consider job-embedded coaching with active coaching.
+
+A 60-study meta-analysis (`[Kraft et al., 2018]`) concluded:
+
+- Teacher instructuction improves 0.49 standard deviations
+- Teacher achievement improves 0.18 standard deviations
+
+:warning: primary school :warning:
+
+
 ## Why would a user use an AI tutor?
 
 As using an AI tutor is as effective as having a real teacher
@@ -161,7 +214,12 @@ to learn things.
 
 ## References
 
+- `[Freeman et al., 2014]` Freeman, S., Eddy, S. L., McDonough, M. J., Smith, M. K., Okoroafor, N., Jordt, H., & Wenderoth, M. P. (2014). Active learning increases student performance in science, engineering, and mathematics. Proceedings of the National Academy of Sciences, 111, 8410-8415. https://doi.org/10.1073/pnas.1319030111
 - `[Huang et al., 2016]` Huang X, Craig SD, Xie J, Graesser A, Hu X. Intelligent tutoring systems work as a math gap reducer in 6th grade after-school program. Learn Individual Differences. 2016;47:258–65. https://doi.org/10.1016/j.lindif.2016.01.012.
 - `[Kestin et al., 2025]` Kestin, G., Miller, K., Klales, A., Milbourne, T., & Ponti, G. (2025). AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting. Scientific Reports, 15, 17458-17458. https://doi.org/10.1038/s41598-025-97652-6
+- `[Kraft et al., 2018]` Kraft, M. A., Blazar, D., & Hogan, D. (2018). The Effect of Teacher Coaching on Instruction and Achievement: A Meta-Analysis of the Causal Evidence. Review of Educational Research, 88, 547-588. https://doi.org/10.3102/0034654318759268
+- `[LearnLM Team et al, 2025]` Team, L., E., :., Wang, A., Rysbek, A., Huber, A., Nambiar, A., Kenolty, A., Caulfield, B., Lilley-Draper, B., Groot, B., Veprek, B., Burdett, C., Willis, C., Barton, C., Smith, D., Mu, G., Walters, H., Jurenka, I., . . . Brazão, V. (2025). AI tutoring can safely and effectively support students: An exploratory RCT in UK classrooms. arXiv, abs/2512.23633. https://doi.org/10.48550/arxiv.2512.23633
 - `[Shih et al., 2023]` Shih SC, Chang CC, Kuo BC, Huang YH. Mathematics intelligent tutoring system for learning multiplication and division of fractions based on diagnostic teaching. Educ Inform Technol. 2023;28(7):9189–210. https://doi.org/10.1007/s10639-022-11553-z.
+- `[Xu et al., 2023]` Xu, Z., Zhou, X., Watts, J. C., & Kogut, A. (2023). The effect of student engagement strategies in online instruction for data management skills. Education and Information Technologies, 28, 10267-10284. https://doi.org/10.1007/s10639-022-11572-w
 - `[Zhao et al., 2026]` Zhao, Can, et al. "Effectiveness of a generative AI-powered digital tutor integrated with a knowledge graph in anatomy education for nursing students: a randomized controlled trial." BMC Medical Education (2026).
+
