@@ -28,6 +28,19 @@ New name for 'Intelligent tutoring system'.
 
 - For learners: AI tutors versus self-study: How effective is self-study?
 
+## AI effectiveness 1: `[Zhao et al., 2026]`
+
+![Zhao et al., 2026, table 3](zhao_et_al_2026_table_3.svg)
+
+Facet                        |Increase of value from traditional to AI
+-----------------------------|----------------------------------------
+Module score                 |11.3
+Final comprehensive score    |12.0
+Knowledge graph comprehension|53.4
+Knowledge retention rate (%) |29.0
+Case inference accuracy (%)  |35.5
+
+
 ## Why would a user use an AI tutor?
 
 As using an AI tutor is as effective as having a real teacher
@@ -36,3 +49,7 @@ to learn things.
 ?How effective is self-study?
  
 
+
+## References
+
+- `[Zhao et al., 2026]` Zhao, Can, et al. "Effectiveness of a generative AI-powered digital tutor integrated with a knowledge graph in anatomy education for nursing students: a randomized controlled trial." BMC Medical Education (2026).
