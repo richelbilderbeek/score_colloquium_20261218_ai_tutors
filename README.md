@@ -1,2 +1,38 @@
-# score_colloqium_20261218_ai_tutors
+# score_colloquium_20261218_ai_tutors
+
 My SCoRe collquium on 2026-12-18 about AI tutors
+
+## Goal of SCoRe Colloquiua
+
+The goal of the  SCoRe Colloquia is to meet and connect with people
+that do similar things and share knowledge.
+
+The goal of SCoRe is to support users in finding/using computational resources.
+
+## Goal of this talk
+
+To discuss the need for AI tutors by training coordinators,
+trainers or users
+
+## What are AI tutors?
+
+
+New name for 'Intelligent tutoring system'.
+
+
+## Why use AI tutors?
+
+- For training coordinators: AI tutors as a service
+
+- For teachers: AI tutors as a tool
+
+- For learners: AI tutors versus self-study: How effective is self-study?
+
+## Why would a user use an AI tutor?
+
+As using an AI tutor is as effective as having a real teacher
+to learn things.
+
+?How effective is self-study?
+ 
+
