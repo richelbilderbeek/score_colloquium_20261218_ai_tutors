@@ -92,11 +92,20 @@ ggplot2::ggsave("zhao_et_al_2026_table_3_all.svg", width = 7, height = 5)
 plot_data(get_tidy_data() |> dplyr::filter(group != "blended"))
 ggplot2::ggsave("zhao_et_al_2026_table_3.svg", width = 7, height = 5)
 
-t_increase_t_to_ai <- get_tidy_data() |>
+t_traditional_to_ai <- get_tidy_data() |>
   dplyr::filter(measurement == "mean") |>
   dplyr::filter(group != "blended") |>
   tidyr::pivot_wider(names_from = group, values_from = value)
-t_increase_t_to_ai$increase <- (t_increase_t_to_ai$ai - t_increase_t_to_ai$traditional) / t_increase_t_to_ai$traditional
-t_increase_t_to_ai$increase_percentage <- t_increase_t_to_ai$increase * 100.0
+t_traditional_to_ai$increase <- (t_traditional_to_ai$ai - t_traditional_to_ai$traditional) / t_traditional_to_ai$traditional
+t_traditional_to_ai$increase_percentage <- t_traditional_to_ai$increase * 100.0
+t_traditional_to_ai |> dplyr::select(outcome, increase_percentage)
 
-t_increase_t_to_ai |> dplyr::select(outcome, increase_percentage)
+t_traditional_to_blended <- get_tidy_data() |>
+  dplyr::filter(measurement == "mean") |>
+  dplyr::filter(group != "ai") |>
+  tidyr::pivot_wider(names_from = group, values_from = value)
+t_traditional_to_blended$increase <- (t_traditional_to_blended$blended - t_traditional_to_blended$traditional) / t_traditional_to_blended$traditional
+t_traditional_to_blended$increase_percentage <- t_traditional_to_blended$increase * 100.0
+t_traditional_to_blended |> dplyr::select(outcome, increase_percentage)
+
+
