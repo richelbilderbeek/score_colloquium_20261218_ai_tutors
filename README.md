@@ -33,7 +33,6 @@ uses a Large Language Model.
 
 ```mermaid
 venn-beta
-    title ITS
     set llm[Uses LLM]
       text a["AI tutor"]
     set no_llm[No use of LLM:]
