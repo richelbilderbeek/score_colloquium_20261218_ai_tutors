@@ -14,146 +14,102 @@ The goal of SCoRe is to support users in finding/using computational resources.
 To discuss the need for AI tutors by training coordinators,
 trainers or users
 
+## What started this talk 1/2
+
+![Slide from Training Clinic](slide_from_training_clinic.png)
+
+Twice the learning gains is huge!
+
+The typical high gains are around 10%.
+
+## What started this talk 2/2
+
+![Figure 1 from Kestin et al., 2025](kestin_et_al_2025_fig_1.svg)
+
 ## What are AI tutors?
 
+An AI tutor is an Intelligent Tutoring System that
+uses a Large Language Model.
 
-New name for 'Intelligent tutoring system'.
+```mermaid
+venn-beta
+    title ITS
+    set llm[Uses LLM]
+      text a["AI tutor"]
+    set no_llm[No use of LLM:]
+      text a["Classic ITS"]
+    union llm,no_llm[""]
+      text a["Intelligent Tutoring Systems"]
+```
 
+Intelligent tutoring systems that do not use an LLMs are called
+classic intelligent tutoring systems.
+
+- Intelligent tutoring system
+- LLM-based tutoring systems
+
+
+It is an AI bot with some prompt engineering
+to take the role as a teaching assistant/tutor.
 
 ## Why use AI tutors?
 
-- For training coordinators: AI tutors as a service
+Group                |Why use
+---------------------|----------------------------------------------
+Learners             |It is even more effective than active learning
+Teachers             |As a tool, especially for learners that need more attention
+Training coordinators|As a service for the learners and teachers
 
-- For teachers: AI tutors as a tool
+## Is using an AI tutor worth it?
 
-- For learners: AI tutors versus self-study: How effective is self-study?
+Study                   |Finding                                                                     |Study size
+------------------------|----------------------------------------------------------------------------|----------
+`[Kestin et al., 2025]` |From active teaching to AI tutors, grades go up 10.56% <!-- 0.33 SDs -->    |233 learners
+`[Zhao et al., 2026]`   |From traditional teaching to AI tutors, grades go up 12.0% <!-- 1.22 SDs -->|301 learners
 
-## AI effectiveness 1: `[Zhao et al., 2026]`
+These are high values!
 
-- Class: Human Anatomy and Histology & Embryology
-- Level: vocational college (Cangzhou Medical College)
-- Randomized controlled trial
-- Traditional = lectures and exercises
-- 301 learners
+Possible problems:
 
-![Zhao et al., 2026, table 3](zhao_et_al_2026_table_3.svg)
+- Recent field, hence few studies
+- Small samples
+- File drawer problem: studies that show a signicant effect are likelier to be published
 
-Facet                        |Description
------------------------------|----------------------------------------
-Module score                 |Score of each module test each 4 weeks
-Final comprehensive score    |Final grade
-Knowledge graph comprehension|Understanding the knowledge graph used in the course
-Knowledge retention rate (%) |Percentage of remembered correct answers month later
-Case inference accuracy (%)  |Questions on applying knowledge in the clinic
 
-Facet                        |T to B|T to AI
------------------------------|------|-------
-Module score                 |4.72  |11.3
-Final comprehensive score    |4.92  |12.0
-Knowledge graph comprehension|28.7  |53.4
-Knowledge retention rate (%) |12.1  |29.0
-Case inference accuracy (%)  |16.6  |35.5
+## Is using an AI tutor worth it, compared to other methods?
 
-## AI effectiveness 2: `[Kestin et al., 2025]`
+Study                   |Finding                                                                     |Study size
+------------------------|----------------------------------------------------------------------------|----------
+`[Kestin et al., 2025]` |From active teaching to AI tutors, grades go up 10.56% <!-- 0.33 SDs -->    |233 learners
+`[Zhao et al., 2026]`   |From traditional teaching to AI tutors, grades go up 12.0% <!-- 1.22 SDs -->|301 learners
+`[Freeman et al., 2014]`|From lecture series to active teaching, grades go up 6% <!-- 0.47 SDs -->   |225 **studies**
 
-Paper claims a 50% learning increase:
+AI improves grades even more than the standard recommended teaching practice!
 
-![Kestin et al., 2025 figure 1](kestin_et_al_2025_fig_1.svg)
+Possible bias:
 
-This may be an oversell:
-
-- The pre-test scores differ: of the learners that did both tests,
-  AI learners had a 8.8% higher pre-score
-
-![Pre-test scores differ](kestin_et_al_2025_pre_scores_took_two_tests.svg)
-
-- The post-test scores differ: only non-AI learners fluked the post-test
-  with a zero or one.
-
-![Only non-AI learners fluked the post-test](kestin_et_al_2025_post_scores_took_two_tests.svg)
-
-However, the effect becomes 1.1% when:
-
-- Selecting for (1) learners that did both test (2) did not fluke any test with
-  a 2.0 or lower
-- Correcting the post-test scores, by reducing these with the advantage
-
-AI prescore: 3.654215
-non-AI prescore 3.428295
-AI advantage: 1.065899
-
-AI post-score: 4.543103
-non-AI post-score: 4.212209
-AI post-score after correction: 4.543103 / 1.065899 = 4.262228
-
-![Only 1.1% increase](kestin_et_al_2025_post_scores_corrected_took_two_tests_without_fluking.svg)
-
-From this we may conclude that AI is best for learners that fluke tests
-and irrelevant of regular learners.
-This effect has been found earlier, yet for 6th grade
-mathematics `[Huang et al., 2016][Shih et al., 2023]`
-
-## AI effectiveness 3 `[LearnLM Team et al, 2025]`
-
-- UK secondary schools, i.e. 11-16 year olds
-
-![LearnLM Team et al, 2025, figure 3](learnlm_team_et_al_2025_fig_3.svg)
-
-Treatment           |Mistake remediation|Misconception resolution|Knowledge transfer
---------------------|-------------------|------------------------|------------------
-Static hint         |64%                |86.5%                   |55.5%
-Human tutor         |90.5%              |94.5%                   |60%
-LearnLM (Supervised)|92%                |95%                     |66%
-
-## There are better ways to improve
-
-### 1. Active teaching
-
-Consider active teaching.
-
-A big meta-analysis (`[Freeman et al., 2014]`) concluded:
-
-- Grades go up 0.47 standard deviation when active teaching
-- Failing 1.95 higher odds for lecturing
- 
-![Freeman et al., 2014, figure 1a](freeman_et_al_2015_fig_1a.svg)
-![Freeman et al., 2014, figure 1b](freeman_et_al_2015_fig_1b.svg)
-
-### 2. Student-centered teaching
-
-One of the strongest effects to improve the quality of teaching
-is to use interactive, learner-centered teaching.
-
-One example randomized control trial is `[Xu et al., 2023]` (84 learners)
-
-Treatment       |Test score
-----------------|--------------------------------------
-Self-study      |13.4 (95% CI 11.5-15.2)
-Teacher-centered|21.9 (95% CI 19.3-24.6)
-Student-centered|29.4 (95% CI 26.4-32.2)
-
-![Xu et al., 2023, figure 2](xu_et_al_2023_fig_2_self_study.svg)
-
-### 3. Job-embedded coaching with active practice
-
-Consider job-embedded coaching with active coaching.
-
-A 60-study meta-analysis (`[Kraft et al., 2018]`) concluded:
-
-- Teacher instructuction improves 0.49 standard deviations
-- Teacher achievement improves 0.18 standard deviations
-
-:warning: primary school :warning:
+- `[Kestin et al., 2025]` and `[Zhao et al., 2026]` are individual studies,
+  where `[Freeman et al., 2014]` is a meta-analysis of 225 studies
 
 
 ## Why would a user use an AI tutor?
+
+- If there are courses that do active teaching,
+  AI tutors may be better
+- If there are courses that do lectures only,
+  AI tutors are better
+- For self-study
+  AI tutors are better
+
+- Compared to active teaching, an AI tutor may be better
+- Compared to lectures, an AI tutor is better
 
 As using an AI tutor is as effective as having a real teacher
 to learn things.
 
 ?How effective is self-study?
  
-
+## Appendix
 
 ## Example prompt
 
@@ -211,6 +167,138 @@ to learn things.
     Assume no prior knowledge. 
     7. Be friendly! You may use emojis 😊🎉.”
     ```
+
+
+## AI effectiveness 1: `[Kestin et al., 2025]`
+
+The main figure suggests a big learning increase:
+
+![Kestin et al., 2025 figure 1](kestin_et_al_2025_fig_1.svg)
+
+However, effect sizes are:
+
+- An increase of 10.56%
+- Cohen's D of 0.33
+
+![Effect 1](post_scores_corrected.svg)
+
+There is a ceiling effect, so the effect size could have been bigger.
+
+Selecting a subgroup that
+
+- Did both pre- and post-test
+- Flunked neither
+
+The effect sizes are:
+
+- An increase of 1.19%
+- Cohen's D of 0.06
+
+[Effect 2](post_scores_corrected_took_two_tests_without_flunking.svg)
+
+There is a ceiling effect, so the effect size could have been bigger.
+
+From this we may conclude that AI is best for learners that flunk tests
+and irrelevant of regular learners.
+This effect has been found earlier, yet for 6th grade
+mathematics `[Huang et al., 2016][Shih et al., 2023]`
+
+## AI effectiveness 2: `[Zhao et al., 2026]`
+
+- Class: Human Anatomy and Histology & Embryology
+- Level: vocational college (Cangzhou Medical College)
+- Randomized controlled trial
+- Traditional = lectures and exercises
+- 301 learners
+
+![Zhao et al., 2026, table 3](zhao_et_al_2026_table_3.svg)
+
+Facet                        |Description
+-----------------------------|----------------------------------------
+Module score                 |Score of each module test each 4 weeks
+Final comprehensive score    |Final grade
+Knowledge graph comprehension|Understanding the knowledge graph used in the course
+Knowledge retention rate (%) |Percentage of remembered correct answers month later
+Case inference accuracy (%)  |Questions on applying knowledge in the clinic
+
+Facet                        |T to B|T to AI|B to AI
+-----------------------------|------|-------|-------
+Module score                 |4.72  |11.3   |6.3
+Final comprehensive score    |4.92  |12.0   |6.7
+Knowledge graph comprehension|28.7  |53.4   |19.2
+Knowledge retention rate (%) |12.1  |29.0   |15.1
+Case inference accuracy (%)  |16.6  |35.5   |16.2
+
+Facet                        |T to B   |T to AI  |B to AI
+-----------------------------|---------|---------|---------
+Module score                 |     0.42|     1.06|     0.64
+Final comprehensive score    |     0.48|     1.22|     0.74
+Knowledge graph comprehension|     1.07|     2.20|     1.20
+Knowledge retention rate (%) |     0.71|     1.76|     1.10
+Case inference accuracy (%)  |     1.13|     2.58|     1.48
+
+## AI effectiveness 3 `[LearnLM Team et al, 2025]`
+
+- UK secondary schools, i.e. 11-16 year olds
+
+![LearnLM Team et al, 2025, figure 3](learnlm_team_et_al_2025_fig_3.svg)
+
+Treatment           |Mistake remediation|Misconception resolution|Knowledge transfer
+--------------------|-------------------|------------------------|------------------
+Static hint         |64%                |86.5%                   |55.5%
+Human tutor         |90.5%              |94.5%                   |60%
+LearnLM (Supervised)|92%                |95%                     |66%
+
+## Alternative: Active teaching
+
+Active teaching is the recommended standard in teaching.
+
+A big meta-analysis (`[Freeman et al., 2014]`) concluded:
+
+- Grades go up 6% <!-- 0.47 SDs --> standard deviation when active teaching
+- Failing 1.95 higher odds for lecturing
+ 
+![Freeman et al., 2014, figure 1a](freeman_et_al_2015_fig_1a.svg)
+![Freeman et al., 2014, figure 1b](freeman_et_al_2015_fig_1b.svg)
+
+
+## Alternative: Student-centered teaching
+
+:warning: small study :warning:
+
+One of the strongest effects to improve the quality of teaching
+is to use interactive, learner-centered teaching.
+
+One example randomized control trial is `[Xu et al., 2023]` (84 learners)
+
+Treatment       |Test score
+----------------|--------------------------------------
+Control         |13.4 (95% CI 11.5-15.2)
+Teacher-centered|21.9 (95% CI 19.3-24.6)
+Student-centered|29.4 (95% CI 26.4-32.2)
+
+- Control: unsupervised self-study
+
+<!-- (29.4 - 21.9) / 21.9 = 34% -->
+
+![Xu et al., 2023, figure 2](xu_et_al_2023_fig_2_self_study.svg)
+
+Note that the effect sizes are very context dependent:
+similar studies find different effects on grades.
+Some studies find a negative effect. Most studies find
+a positive but modest effect.
+
+## Alternative: Job-embedded coaching with active practice
+
+:warning: primary school :warning:
+
+Consider job-embedded coaching with active coaching.
+
+A 60-study meta-analysis (`[Kraft et al., 2018]`) concluded:
+
+- Teacher instructuction improves 0.49 standard deviations
+- Teacher achievement improves 0.18 standard deviations
+
 
 ## References
 
