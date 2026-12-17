@@ -29,28 +29,23 @@ The typical high gains are around 10%.
 ## What are AI tutors?
 
 An AI tutor is an Intelligent Tutoring System that
-uses a Large Language Model.
+uses a Large Language Model that has a
+prompt ('guardrails') that makes it suitable for teaching.
 
 ```mermaid
-venn-beta
-    set llm[Uses LLM]
-      text a["AI tutor"]
-    set no_llm[No use of LLM:]
-      text a["Classic ITS"]
-    union llm,no_llm[""]
-      text a["Intelligent Tutoring Systems"]
+flowchart TD
+  subgraph its["Intelligent Tutoring Systems"]
+    subgraph llm["Uses LLM"]
+      subgraph guardrails["Has guardrails"]
+        tutor["AI tutor"]
+      end
+    end
+
+    subgraph no_llm["No use of LLM"]
+      classic["Classic ITS"]
+    end
+  end
 ```
-
-Intelligent tutoring systems that do not use an LLMs are called
-classic intelligent tutoring systems.
-
-- Intelligent tutoring system
-- LLM-based tutoring systems
-
-
-It is an AI bot with some prompt engineering
-to take the role as a teaching assistant/tutor.
-
 
 ## AI tutors need guardrails
 
