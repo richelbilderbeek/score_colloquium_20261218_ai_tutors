@@ -16,7 +16,7 @@ number-offset: -1
 
 <https://richelbilderbeek.github.io/score_colloquium_20261218_ai_tutors/>
 
-![CC-BY-SA](CC-BY-SA_25.png) Richèl Bilderbeek [![DOI](https://zenodo.org/badge/1253770526.svg)](https://doi.org/10.5281/zenodo.21870485)
+![CC-BY-SA](CC-BY-SA_25.png) Richèl Bilderbeek [![DOI](https://zenodo.org/badge/github/1497329428.svg)](https://doi.org/10.5281/zenodo.25344508)
 
 ## Goal of this talk
 
