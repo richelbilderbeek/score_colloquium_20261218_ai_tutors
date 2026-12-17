@@ -16,7 +16,7 @@ trainers or users
 
 ## What started this talk 1/2
 
-![Slide from Training Clinic](https://raw.githubusercontent.com/richelbilderbeek/score_colloquium_20261218_ai_tutors/main/slide_from_training_clinic.png)
+![Slide from Training Clinic](slide_from_training_clinic.png)
 
 Twice the learning gains is huge!
 
@@ -24,7 +24,7 @@ The typical high gains are around 10%.
 
 ## What started this talk 2/2
 
-![Figure 1 from Kestin et al., 2025](https://raw.githubusercontent.com/richelbilderbeek/score_colloquium_20261218_ai_tutors/main/kestin_et_al_2025_fig_1.svg)
+![Figure 1 from Kestin et al., 2025](kestin_et_al_2025_fig_1.svg)
 
 ## What are AI tutors?
 
@@ -213,14 +213,14 @@ to learn things.
 
 The main figure suggests a big learning increase:
 
-![Kestin et al., 2025 figure 1](https://raw.githubusercontent.com/richelbilderbeek/score_colloquium_20261218_ai_tutors/main/kestin_et_al_2025_fig_1.svg)
+![Kestin et al., 2025 figure 1](kestin_et_al_2025_fig_1.svg)
 
 However, effect sizes are:
 
 - An increase of 10.56%
 - Cohen's D of 0.33
 
-![Effect 1](https://raw.githubusercontent.com/richelbilderbeek/score_colloquium_20261218_ai_tutors/main/post_scores_corrected.svg)
+![Effect 1](post_scores_corrected.svg)
 
 There is a ceiling effect, so the effect size could have been bigger.
 
@@ -234,7 +234,7 @@ The effect sizes are:
 - An increase of 1.19%
 - Cohen's D of 0.06
 
-[Effect 2](https://raw.githubusercontent.com/richelbilderbeek/score_colloquium_20261218_ai_tutors/main/post_scores_corrected_took_two_tests_without_flunking.svg)
+[Effect 2](post_scores_corrected_took_two_tests_without_flunking.svg)
 
 There is a ceiling effect, so the effect size could have been bigger.
 
@@ -251,7 +251,7 @@ mathematics `[Huang et al., 2016][Shih et al., 2023]`
 - Traditional = lectures and exercises
 - 301 learners
 
-![Zhao et al., 2026, table 3](https://raw.githubusercontent.com/richelbilderbeek/score_colloquium_20261218_ai_tutors/main/zhao_et_al_2026_table_3.svg)
+![Zhao et al., 2026, table 3](zhao_et_al_2026_table_3.svg)
 
 Facet                        |Description
 -----------------------------|----------------------------------------
@@ -281,7 +281,7 @@ Case inference accuracy (%)  |     1.13|     2.58|     1.48
 
 - UK secondary schools, i.e. 11-16 year olds
 
-![LearnLM Team et al, 2025, figure 3](https://raw.githubusercontent.com/richelbilderbeek/score_colloquium_20261218_ai_tutors/main/learnlm_team_et_al_2025_fig_3.svg)
+![LearnLM Team et al, 2025, figure 3](learnlm_team_et_al_2025_fig_3.svg)
 
 Treatment           |Mistake remediation|Misconception resolution|Knowledge transfer
 --------------------|-------------------|------------------------|------------------
@@ -291,9 +291,7 @@ LearnLM (Supervised)|92%                |95%                     |66%
 
 ## AI effectiveness 4 `[Bastani et al., 2025]`
 
-
-
-![](https://raw.githubusercontent.com/richelbilderbeek/score_colloquium_20261218_ai_tutors/main/bastani_et_al_2025_grades.svg)
+![](bastani_et_al_2025_grades.svg)
 
 |treatment | test| mean_grade|
 |:---------|----:|----------:|
@@ -306,9 +304,6 @@ LearnLM (Supervised)|92%                |95%                     |66%
 
 It depends on the test if AI has an effect at all.
 
-
-
-
 ## Alternative: Active teaching
 
 Active teaching is the recommended standard in teaching.
@@ -318,8 +313,8 @@ A big meta-analysis (`[Freeman et al., 2014]`) concluded:
 - Grades go up 6% <!-- 0.47 SDs --> standard deviation when active teaching
 - Failing 1.95 higher odds for lecturing
  
-![Freeman et al., 2014, figure 1a](https://raw.githubusercontent.com/richelbilderbeek/score_colloquium_20261218_ai_tutors/main/freeman_et_al_2015_fig_1a.svg)
-![Freeman et al., 2014, figure 1b](https://raw.githubusercontent.com/richelbilderbeek/score_colloquium_20261218_ai_tutors/main/freeman_et_al_2015_fig_1b.svg)
+![Freeman et al., 2014, figure 1a](freeman_et_al_2015_fig_1a.svg)
+![Freeman et al., 2014, figure 1b](freeman_et_al_2015_fig_1b.svg)
 
 
 ## Alternative: Student-centered teaching
@@ -341,7 +336,7 @@ Student-centered|29.4 (95% CI 26.4-32.2)
 
 <!-- (29.4 - 21.9) / 21.9 = 34% -->
 
-![Xu et al., 2023, figure 2](https://raw.githubusercontent.com/richelbilderbeek/score_colloquium_20261218_ai_tutors/main/xu_et_al_2023_fig_2_self_study.svg)
+![Xu et al., 2023, figure 2](xu_et_al_2023_fig_2_self_study.svg)
 
 Note that the effect sizes are very context dependent:
 similar studies find different effects on grades.
@@ -359,7 +354,6 @@ A 60-study meta-analysis (`[Kraft et al., 2018]`) concluded:
 - Teacher instructuction improves 0.49 standard deviations
 - Teacher achievement improves 0.18 standard deviations
 
-
 ## References
 
 - `[Bastani et al., 2025]` Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122, e2422633122-e2422633122. https://doi.org/10.1073/pnas.2422633122
@@ -372,8 +366,3 @@ A 60-study meta-analysis (`[Kraft et al., 2018]`) concluded:
 - `[Xu et al., 2023]` Xu, Z., Zhou, X., Watts, J. C., & Kogut, A. (2023). The effect of student engagement strategies in online instruction for data management skills. Education and Information Technologies, 28, 10267-10284. https://doi.org/10.1007/s10639-022-11572-w
 - `[Zhao et al., 2026]` Zhao, Can, et al. "Effectiveness of a generative AI-powered digital tutor integrated with a knowledge graph in anatomy education for nursing students: a randomized controlled trial." BMC Medical Education (2026).
 
-
-
-## Source code
-
-The source code is at [https://github.com/richelbilderbeek/score_colloquium_20261218_ai_tutors](https://github.com/richelbilderbeek/score_colloquium_20261218_ai_tutors).
