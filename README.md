@@ -51,6 +51,26 @@ classic intelligent tutoring systems.
 It is an AI bot with some prompt engineering
 to take the role as a teaching assistant/tutor.
 
+
+## AI tutors need guardrails
+
+!!! quote "Why regular chatbots are not good enough"
+
+    A key question that remains is how generative AI affects
+    how humans learn novel skills [...].
+    However, many generative AI deployments are designed to automate tasks
+    without consideration for impact on learning.
+
+    `[Bastani et al., 2025]`
+
+An AI tutor must have a prompt that promotes learning,
+else it can be harmful `[Bastani et al., 2025]`
+<!-- 17% reduced grades over no access -->
+
+AI can hallucinate, hence prompts are created that give the correct answer
+in both studies that show
+benefits `[Bastani et al., 2025][Kestin et al., 2025]`.
+
 ## Why use AI tutors?
 
 Group                |Why use
@@ -74,6 +94,7 @@ Possible problems:
 - Recent field, hence few studies
 - File drawer problem: studies that show a signicant effect are likelier to be published
 
+
 ## Is using an AI tutor worth it, compared to other methods?
 
 Study                   |Finding                                                                     |Study size
@@ -81,6 +102,9 @@ Study                   |Finding                                                
 Previous ones           |Increase in grades by 34.3% on average                                      |4 studies
 `[Freeman et al., 2014]`|From lecture series to active teaching, grades go up 6% <!-- 0.47 SDs -->   |225 studies
 
+Even though 
+'passive lectures are among the least effective modes of instruction' 
+`[Kestin et al., 2025]`, switching it to active teaching only gains 6%!
 
 AI improves grades even more than the standard recommended teaching practice!
 
@@ -274,7 +298,7 @@ LearnLM (Supervised)|92%                |95%                     |66%
 
 
 
-![](obastani_et_al_2025_grades.svg)
+![](bastani_et_al_2025_grades.svg)
 
 |treatment | test| mean_grade|
 |:---------|----:|----------:|
