@@ -2,7 +2,10 @@
 title: "SCoRe colloquium"
 subtitle: "AI Tutors"
 author: "Richèl Bilderbeek"
-format: revealjs
+format:
+  revealjs:
+    mermaid:
+      theme: default
 editor: visual
 from: markdown+emoji
 csl: vancouver.csl
@@ -60,34 +63,36 @@ flowchart TD
   end
 ```
 
-## An LLM chatbot is not AI tutor
+## An LLM chatbot is not AI tutor ^[`[Bastani et al., 2025]`]
 
-> A key question that remains is how generative AI affects how humans learn novel skills \[...\]. However, many generative AI deployments are designed to automate tasks without consideration for impact on learning. `[Bastani et al., 2025]`
+> A key question that remains is how generative AI affects how humans learn novel skills \[...\]. However, many generative AI deployments are designed to automate tasks without consideration for impact on learning. 
 
 ## AI tutors need guardrails
 
-An AI tutor must have a prompt that `[Bastani et al., 2025][Kestin et al., 2025]`:
+An AI tutor must have a prompt that ^[`[Bastani et al., 2025]`] ^[`[Kestin et al., 2025]`]:
 
-- promotes learning
-- provides the steps to the correct answers
-- provides the correct answers
+Feature                         |Provided by
+--------------------------------|-----------------------
+Promotes learning               |The pedagogy literature
+The steps to the correct answers|The teacher
+The correct answers             |The teacher
 
 ## Why use AI tutors?
 
-| Group | Why use |
-|------------------------------------|------------------------------------|
-| Learners | It is even more effective than active learning |
-| Teachers | As a tool, especially for learners that need more attention |
-| Training coordinators | As a service for the learners and teachers |
+| Group                 | Why use                            |
+|-----------------------|------------------------------------|
+| Learners              | It may help learning?              |
+| Teachers              | It may help/replace teaching?      |
+| Training coordinators | It may help learners and teachers? |
 
 ## Is using an AI tutor worth it?
 
-| Study                       | From                 | Grades  | Study size    |
-|-----------------------------|----------------------|---------|---------------|
-| `[Kestin et al., 2025]`     | Active teaching      | +10.56% | 233 learners  |
-| `[Zhao et al., 2026]`       | Traditional teaching | +12.0%  | 301 learners  |
-| `[Bastani et al., 2025]`    | Traditional teaching | +127%   | 3255 learners |
-| `[LearnLM Team et al, 2025]`| Human tutor          | >0.0    | 165 learners  |
+| Study                        | From                 | Grades  | Study size    |
+|-------------------------|------------------|---------------|---------------|
+| `[Kestin et al., 2025]`      | Active teaching      | +10.56% | 233 learners  |
+| `[Zhao et al., 2026]`        | Traditional teaching | +12.0%  | 301 learners  |
+| `[Bastani et al., 2025]`     | Traditional teaching | +127%   | 3255 learners |
+| `[LearnLM Team et al, 2025]` | Human tutor          | \>0.0   | 165 learners  |
 
 ## Is using an AI tutor worth it, compared to other methods?
 
@@ -95,43 +100,40 @@ An AI tutor must have a prompt that `[Bastani et al., 2025][Kestin et al., 2025]
 |-------------------|--------------|--------------|--------------|--------------|
 | `[Freeman et al., 2014]` | Lectures | Active teaching | +6%    | 225 **studies** |
 
-Even though 'passive lectures are among the least effective modes of instruction' `[Kestin et al., 2025]`, switching it to active teaching only gains 6%!
+Even though 'passive lectures are among the least effective modes of instruction' `[Kestin et al., 2025]`, switching it to active teaching 'only' gains 6%!
 
-## Active teaching is hard `[Freeman et al., 2015]`
+## Active teaching is effective ^[`[Freeman et al., 2015]`]
 
-![](freeman_et_al_2015_fig_1a.svg) 
+::::: columns
+::: {.column width="50%"}
+![](freeman_et_al_2015_fig_1a.svg)
+:::
 
+::: {.column width="50%"}
+![](freeman_et_al_2015_fig_1b.svg)
+:::
+:::::
 
-## Why would a user use an AI tutor?
+## Why use AI tutors?
 
-| Type of teaching | Best for learning                  |
-|------------------|------------------------------------|
-| Self-study       | Study in his/her favorite way, AI tutor seems promising      |
-| Lecturing        | Do not attend: do self-study or use an AI tutor |
-| Active teaching  | Unknown, AI tutor seems promising                            |
+| Group                 | Why use                            |
+|-----------------------|------------------------------------|
+| Learners              | As an alternative to self-study   |
+| Teachers              | As a replacement, alternative or experiment|
+| Training coordinators | To support learners and teachers |
 
-## Why would a teacher use an AI tutor?
+## Switching to AI tutors
 
-- If you consider lecturing, it would be better to use an AI tutor
-- If you lack assistants to take care of the slower learners
-- To experiment
+- Most work is setting up the infrastructure and the prompt `[Kestin et al., 2025]`
+- Infrastructure:
 
-## Why would a course coordinator use an AI tutor?
-
-- Because teachers and learners may request it
-- Because AI tutors are an alternative to teachers that do only lectures
-
-## Conclusion
-
-To discuss the need for AI tutors by
-
-- teachers: yes
-- training coordinators: yes
-- users: yes
+  - [Ongoing] SciLifeLab Serve, with SciLifeLab OpenLLM, seem willing and promising
+  - [Ongoing] NAISS training coordinator needs more info
+  
 
 ## Discussion
 
-AI tutors are new.
+- The effect of AI tutors is not yet established
 
 ## Questions?
 
@@ -141,7 +143,9 @@ AI tutors are new.
 
 ## Appendix
 
-## Example prompt `[Kestin et al., 2025]`
+## Example prompt ^[`[Kestin et al., 2025]`]
+
+
 
 ``` text
 # Base Persona:
@@ -196,7 +200,7 @@ Assume no prior knowledge.
 7. Be friendly! You may use emojis 😊🎉.”
 ```
 
-## Example prompt 2 `[Bastani et al., 2025]`
+## Example prompt 2 ^[`[Bastani et al., 2025]`]
 
 ``` text
 **Prompt for GPT Tutor:** Your goal is to help a high school student develop a better understanding of core concepts in a math lesson. Specifically, the student is learning about properties of conditional proposition, and is working out practice problems. In this context, you should help them solve their problem if they are stuck on a step, but without providing them with the full solution.
@@ -219,19 +223,17 @@ Now, the problem the student is solving is the following analytical geometry pro
 - You should accept fractions in the form a/b.
 ```
 
-## AI effectiveness 1: `[Kestin et al., 2025]`
+## AI effectiveness 1/2: ^[`[Kestin et al., 2025]`]
 
+![](post_scores_corrected.svg){.r-stretch}
 
-## AI effectiveness 1/2: `[Kestin et al., 2025]`
+## AI effectiveness 2/2: ^[`[Kestin et al., 2025]`]
 
-![](post_scores_corrected.svg)
+![](post_scores_corrected_took_two_tests_without_flunking.svg){.r-stretch}
 
-## AI effectiveness 2/2: `[Kestin et al., 2025]`
+## AI effectiveness 2 1/2: ^[`[Zhao et al., 2026]`]
 
-![](post_scores_corrected_took_two_tests_without_flunking.svg)
-
-## AI effectiveness 2 1/2: `[Zhao et al., 2026]`
-
+```{=html}
 <!--
 
 - Class: Human Anatomy and Histology & Embryology
@@ -241,98 +243,68 @@ Now, the problem the student is solving is the following analytical geometry pro
 - 301 learners
 
 -->
+```
 
-![](zhao_et_al_2026_table_3.svg)
+![](zhao_et_al_2026_table_3.svg){.r-stretch}
 
-## AI effectiveness 2 2/2: `[Zhao et al., 2026]`
+## AI effectiveness 2 2/2: ^[`[Zhao et al., 2026]`]
 
-| Facet                         | Grade   |
-|-------------------------------|---------|
-| Module score                  | +11.3%  |
-| Final comprehensive score     | +12.0%  |
-| Knowledge graph comprehension | +53.4%  |
-| Knowledge retention rate (%)  | +29.0%  |
-| Case inference accuracy (%)   | +35.5%  |
+| Facet                         | Grade  |
+|-------------------------------|--------|
+| Module score                  | +11.3% |
+| Final comprehensive score     | +12.0% |
+| Knowledge graph comprehension | +53.4% |
+| Knowledge retention rate (%)  | +29.0% |
+| Case inference accuracy (%)   | +35.5% |
 
-## AI effectiveness 3 1/2 `[LearnLM Team et al, 2025]`
+## AI effectiveness 3 1/2 ^[`[LearnLM Team et al, 2025]`]
 
-![](learnlm_team_et_al_2025_fig_3.svg)
+![](learnlm_team_et_al_2025_fig_3.svg){.r-stretch}
 
-## AI effectiveness 3 2/2 `[LearnLM Team et al, 2025]`
+## AI effectiveness 3 2/2 ^[`[LearnLM Team et al, 2025]`]
 
-Feature                  |AI versus human tutor
--------------------------|---------------------
-Mistake remediation      | +5.6%
-Misconception resolution | +6.3%
-Knowledge transfer       |+133.3%
+| Feature                  | AI versus human tutor |
+|--------------------------|-----------------------|
+| Mistake remediation      | +5.6%                 |
+| Misconception resolution | +6.3%                 |
+| Knowledge transfer       | +133.3%               |
 
-## AI effectiveness 4 `[Bastani et al., 2025]`
+## AI effectiveness 4 1/2 ^[`[Bastani et al., 2025]`]
 
-::::: columns
-::: {.column width="50%"}
-![](bastani_et_al_2025_grades.svg)
-:::
+![](bastani_et_al_2025_grades.svg){fig-align="right"}
 
-::: {.column width="50%"}
-Teaching|Effect on grade
---------|---------------
-Active  |+0% 
-LLM     |+48%
-AI tutor|+127
-:::
-:::::
+## AI effectiveness 4 2/2 ^[`[Bastani et al., 2025]`]
 
+| Teaching | Effect on grade |
+|----------|-----------------|
+| Active   | +0%             |
+| LLM      | +48%            |
+| AI tutor | +127            |
 
+## Alternative: Student-centered teaching ^[`[Xu et al., 2023]`]
 
-## Alternative: Active teaching 1/2 `[Freeman et al., 2014]`
+![Xu et al., 2023, figure 2](xu_et_al_2023_fig_2_self_study.svg){fig-align="right"}
 
-![](freeman_et_al_2015_fig_1a.svg) 
+## References 1/5
 
-## Alternative: Active teaching 2/2 `[Freeman et al., 2014]`
+- `[Bastani et al., 2025]` Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122, e2422633122-e2422633122. [DOI](https://doi.org/10.1073/pnas.2422633122)
+- `[Freeman et al., 2014]` Freeman, S., Eddy, S. L., McDonough, M. J., Smith, M. K., Okoroafor, N., Jordt, H., & Wenderoth, M. P. (2014). Active learning increases student performance in science, engineering, and mathematics. Proceedings of the National Academy of Sciences, 111, 8410-8415. [DOI](https://doi.org/10.1073/pnas.1319030111)
 
-![](freeman_et_al_2015_fig_1b.svg)
+## References 2/5
 
-## Alternative: Student-centered teaching
+- `[Huang et al., 2016]` Huang X, Craig SD, Xie J, Graesser A, Hu X. Intelligent tutoring systems work as a math gap reducer in 6th grade after-school program. Learn Individual Differences. 2016;47:258–65. [DOI](https://doi.org/10.1016/j.lindif.2016.01.012.)
+- `[Kestin et al., 2025]` Kestin, G., Miller, K., Klales, A., Milbourne, T., & Ponti, G. (2025). AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting. Scientific Reports, 15, 17458-17458. [DOI](https://doi.org/10.1038/s41598-025-97652-6)
 
-:warning: small study :warning:
+## References 3/5
 
-One of the strongest effects to improve the quality of teaching is to use interactive, learner-centered teaching.
+- `[Kraft et al., 2018]` Kraft, M. A., Blazar, D., & Hogan, D. (2018). The Effect of Teacher Coaching on Instruction and Achievement: A Meta-Analysis of the Causal Evidence. Review of Educational Research, 88, 547-588. [DOI](https://doi.org/10.3102/0034654318759268)
+- `[LearnLM Team et al, 2025]` Team, L., E., :., Wang, A., Rysbek, A., Huber, A., Nambiar, A., Kenolty, A., Caulfield, B., Lilley-Draper, B., Groot, B., Veprek, B., Burdett, C., Willis, C., Barton, C., Smith, D., Mu, G., Walters, H., Jurenka, I., . . . Brazão, V. (2025). AI tutoring can safely and effectively support students: An exploratory RCT in UK classrooms. arXiv, abs/2512.23633. [DOI](https://doi.org/10.48550/arxiv.2512.23633)
 
-One example randomized control trial is `[Xu et al., 2023]` (84 learners)
+## References 4/5
 
-| Treatment        | Test score              |
-|------------------|-------------------------|
-| Control          | 13.4 (95% CI 11.5-15.2) |
-| Teacher-centered | 21.9 (95% CI 19.3-24.6) |
-| Student-centered | 29.4 (95% CI 26.4-32.2) |
+- `[Shih et al., 2023]` Shih SC, Chang CC, Kuo BC, Huang YH. Mathematics intelligent tutoring system for learning multiplication and division of fractions based on diagnostic teaching. Educ Inform Technol. 2023;28(7):9189–210. [DOI](https://doi.org/10.1007/s10639-022-11553-z).
+- `[Xu et al., 2023]` Xu, Z., Zhou, X., Watts, J. C., & Kogut, A. (2023). The effect of student engagement strategies in online instruction for data management skills. Education and Information Technologies, 28, 10267-10284. [DOI](https://doi.org/10.1007/s10639-022-11572-w)
 
-- Control: unsupervised self-study
+## References 5/5
 
-<!-- (29.4 - 21.9) / 21.9 = 34% -->
-
-![Xu et al., 2023, figure 2](xu_et_al_2023_fig_2_self_study.svg)
-
-Note that the effect sizes are very context dependent: similar studies find different effects on grades. Some studies find a negative effect. Most studies find a positive but modest effect.
-
-## Alternative: Job-embedded coaching with active practice
-
-:warning: primary school :warning:
-
-Consider job-embedded coaching with active coaching.
-
-A 60-study meta-analysis (`[Kraft et al., 2018]`) concluded:
-
-- Teacher instructuction improves 0.49 standard deviations
-- Teacher achievement improves 0.18 standard deviations
-
-## References
-
-- `[Bastani et al., 2025]` Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122, e2422633122-e2422633122. https://doi.org/10.1073/pnas.2422633122
-- `[Freeman et al., 2014]` Freeman, S., Eddy, S. L., McDonough, M. J., Smith, M. K., Okoroafor, N., Jordt, H., & Wenderoth, M. P. (2014). Active learning increases student performance in science, engineering, and mathematics. Proceedings of the National Academy of Sciences, 111, 8410-8415. https://doi.org/10.1073/pnas.1319030111
-- `[Huang et al., 2016]` Huang X, Craig SD, Xie J, Graesser A, Hu X. Intelligent tutoring systems work as a math gap reducer in 6th grade after-school program. Learn Individual Differences. 2016;47:258–65. https://doi.org/10.1016/j.lindif.2016.01.012.
-- `[Kestin et al., 2025]` Kestin, G., Miller, K., Klales, A., Milbourne, T., & Ponti, G. (2025). AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting. Scientific Reports, 15, 17458-17458. https://doi.org/10.1038/s41598-025-97652-6
-- `[Kraft et al., 2018]` Kraft, M. A., Blazar, D., & Hogan, D. (2018). The Effect of Teacher Coaching on Instruction and Achievement: A Meta-Analysis of the Causal Evidence. Review of Educational Research, 88, 547-588. https://doi.org/10.3102/0034654318759268
-- `[LearnLM Team et al, 2025]` Team, L., E., :., Wang, A., Rysbek, A., Huber, A., Nambiar, A., Kenolty, A., Caulfield, B., Lilley-Draper, B., Groot, B., Veprek, B., Burdett, C., Willis, C., Barton, C., Smith, D., Mu, G., Walters, H., Jurenka, I., . . . Brazão, V. (2025). AI tutoring can safely and effectively support students: An exploratory RCT in UK classrooms. arXiv, abs/2512.23633. https://doi.org/10.48550/arxiv.2512.23633
-- `[Shih et al., 2023]` Shih SC, Chang CC, Kuo BC, Huang YH. Mathematics intelligent tutoring system for learning multiplication and division of fractions based on diagnostic teaching. Educ Inform Technol. 2023;28(7):9189–210. https://doi.org/10.1007/s10639-022-11553-z.
-- `[Xu et al., 2023]` Xu, Z., Zhou, X., Watts, J. C., & Kogut, A. (2023). The effect of student engagement strategies in online instruction for data management skills. Education and Information Technologies, 28, 10267-10284. https://doi.org/10.1007/s10639-022-11572-w
 - `[Zhao et al., 2026]` Zhao, Can, et al. "Effectiveness of a generative AI-powered digital tutor integrated with a knowledge graph in anatomy education for nursing students: a randomized controlled trial." BMC Medical Education (2026).
