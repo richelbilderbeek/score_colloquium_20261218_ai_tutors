@@ -1,2 +1,5 @@
 *.html
 presentation_files/
+presentation.aux
+presentation.log
+presentation.tex

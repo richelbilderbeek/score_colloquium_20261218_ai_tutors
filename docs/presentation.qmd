@@ -20,7 +20,7 @@ number-offset: -1
 
 <https://richelbilderbeek.github.io/score_colloquium_20261218_ai_tutors/>
 
-![CC-BY-SA](CC-BY-SA_25.png) Richèl Bilderbeek [![DOI](https://zenodo.org/badge/github/1497329428.svg)](https://doi.org/10.5281/zenodo.25344508)
+![CC-BY-SA](CC-BY-SA_25.png) Richèl Bilderbeek
 
 :speech_balloon: 'Rea-shell', rhymes on 'sea shell'
 
@@ -165,7 +165,7 @@ Never hesitate to contact me at
 
 or any other way
 
-![CC-BY-SA](CC-BY-SA_25.png) [![DOI](https://zenodo.org/badge/github/1497329428.svg)](https://doi.org/10.5281/zenodo.25344508)
+![CC-BY-SA](CC-BY-SA_25.png)
 
 # Appendix
 
