@@ -5,3 +5,4 @@
 My SCoRe collquium on 2026-12-18 about AI tutors
 
 - [The presentation (`.qmd`)](presentation.qmd)
+- [The presentation (`.pdf`)](presentation.pdf)
