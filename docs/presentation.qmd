@@ -2,7 +2,10 @@
 title: "SCoRe colloquium"
 subtitle: "AI Tutors"
 author: "Richèl Bilderbeek"
-format: revealjs
+format:
+  revealjs:
+    mermaid:
+      theme: default
 editor: visual
 from: markdown+emoji
 csl: vancouver.csl
